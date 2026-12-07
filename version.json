@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "build": 2,
-  "apk_url": "https://github.com/its-toxic/etman/releases/latest/download/app-release.apk",
-  "notes": "تحسينات وإصلاح بعض الأخطاء"
+  "version": "1.0.2",
+  "build": 3,
+  "apk_url": "https://github.com/its-toxic/etmain/releases/download/v1.0.2/etmain.apk",
+  "notes": "إصلاح خلفيات الأذان وإمكانية تغييرها لكل صلاة\nإضافة نظام التحديثات من GitHub مع عرض ما الجديد\nتحسين قصص الأنبياء بمحتوى مفصل\nتشغيل عدة آيات متتابعة في المصحف مع زر إيقاف\nإصلاح الويدجت بعد إعادة التشغيل"
 }
